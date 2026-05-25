@@ -1,0 +1,18 @@
+# Ignorar banco de dados JSON
+data/
+
+# Ignorar cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar ambientes virtuais (caso você crie um depois)
+venv/
+.venv/
+env/
+.env
+
+# Ignorar pastas do sistema operacional
+.DS_Store
+Thumbs.db
